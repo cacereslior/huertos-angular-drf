@@ -1,0 +1,23 @@
+{% extends "huertos/base.html" %}
+{% block title %}Inicio | Gestión de Huertos{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>Sistema de Gestión de Huertos Escolares</h1>
+  <p class="muted">Administra responsables, huertos, cultivos, cuidados y cosechas. La aplicación incluye páginas web y endpoints REST.</p>
+</section>
+<div class="grid">
+  <section class="panel"><h2>Responsables</h2><p>Registra quién está a cargo.</p><a class="btn" href="/responsables/">Abrir</a></section>
+  <section class="panel"><h2>Huertos</h2><p>Ubicación, tamaño y responsable.</p><a class="btn" href="/huertos/">Abrir</a></section>
+  <section class="panel"><h2>Cultivos</h2><p>Tipo, fecha de siembra y estado.</p><a class="btn" href="/cultivos/">Abrir</a></section>
+  <section class="panel"><h2>API REST</h2><p>Consulta datos como JSON o crea registros mediante POST.</p><a class="btn" href="/api/cultivos/">Probar API</a></section>
+</div>
+<section class="panel">
+  <h2>Endpoints disponibles</h2>
+  <ul>
+    <li><code>GET/POST /api/responsables/</code></li><li><code>GET/POST /api/huertos/</code></li>
+    <li><code>GET/POST /api/cultivos/</code></li><li><code>GET/POST /api/cuidados/</code></li>
+    <li><code>GET/POST /api/cosechas/</code></li>
+    <li><code>GET /api/cultivos/solo-lectura/</code> (solo lectura)</li>
+  </ul>
+</section>
+{% endblock %}

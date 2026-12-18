@@ -1,0 +1,64 @@
+[
+  {
+    "model": "huertos.responsable",
+    "pk": 1,
+    "fields": {
+      "nombre": "Equipo",
+      "apellido": "Demostración",
+      "correo": "huertos@example.test"
+    }
+  },
+  {
+    "model": "huertos.huerto",
+    "pk": 1,
+    "fields": {
+      "nombre": "Huerto norte",
+      "ubicacion": "Sector A",
+      "tamano": "25.00",
+      "responsable": 1
+    }
+  },
+  {
+    "model": "huertos.huerto",
+    "pk": 2,
+    "fields": {
+      "nombre": "Huerto sur",
+      "ubicacion": "Sector B",
+      "tamano": "15.00",
+      "responsable": 1
+    }
+  },
+  {
+    "model": "huertos.cultivo",
+    "pk": 1,
+    "fields": {
+      "nombre": "Lechuga",
+      "tipo": "Hortaliza",
+      "fecha_siembra": "2026-10-12",
+      "estado": "sembrado",
+      "huerto": 1
+    }
+  },
+  {
+    "model": "huertos.cultivo",
+    "pk": 2,
+    "fields": {
+      "nombre": "Rábano",
+      "tipo": "Hortaliza",
+      "fecha_siembra": "2026-10-19",
+      "estado": "creciendo",
+      "huerto": 1
+    }
+  },
+  {
+    "model": "huertos.cultivo",
+    "pk": 3,
+    "fields": {
+      "nombre": "Acelga",
+      "tipo": "Hortaliza",
+      "fecha_siembra": "2026-10-22",
+      "estado": "sembrado",
+      "huerto": 2
+    }
+  }
+]

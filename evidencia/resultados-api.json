@@ -1,0 +1,59 @@
+{
+  "cultivo": {
+    "id": 1,
+    "nombre": "Lechuga",
+    "tipo": "Hortaliza",
+    "fecha_siembra": "2026-10-12",
+    "estado": "sembrado",
+    "huerto": 1,
+    "huerto_detalle": {
+      "id": 1,
+      "nombre": "Huerto norte",
+      "ubicacion": "Sector A",
+      "tamano": "25.00",
+      "responsable": 1
+    }
+  },
+  "creada": {
+    "id": 4,
+    "nombre": "Cilantro",
+    "tipo": "Aromática",
+    "fecha_siembra": "2026-10-28",
+    "estado": "sembrado",
+    "huerto": 2,
+    "huerto_detalle": {
+      "id": 2,
+      "nombre": "Huerto sur",
+      "ubicacion": "Sector B",
+      "tamano": "15.00",
+      "responsable": 1
+    }
+  },
+  "invalida": {
+    "nombre": [
+      "Este campo es requerido."
+    ]
+  },
+  "huertos": [
+    {
+      "id": 1,
+      "nombre": "Huerto norte",
+      "ubicacion": "Sector A",
+      "tamano": "25.00",
+      "responsable": 1
+    },
+    {
+      "id": 2,
+      "nombre": "Huerto sur",
+      "ubicacion": "Sector B",
+      "tamano": "15.00",
+      "responsable": 1
+    }
+  ],
+  "cuidado": {
+    "id": 1,
+    "descripcion": "Riego manual",
+    "fecha": "2026-10-30",
+    "cultivo": 1
+  }
+}

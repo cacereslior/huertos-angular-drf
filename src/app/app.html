@@ -1,0 +1,39 @@
+<main>
+  <header>
+    <p>GESTIÓN DE HUERTOS ESCOLARES</p>
+    <h1>Registro de cultivos</h1>
+    <div>Consulta los cultivos y el huerto correspondiente.</div>
+  </header>
+
+  <section aria-labelledby="registros">
+    <div class="section-heading">
+      <h2 id="registros">Cultivos registrados</h2>
+      @if (!cargando() && !error()) {
+        <span>{{ cultivos().length }} registros</span>
+      }
+    </div>
+    @if (cargando()) {
+      <p role="status">Cargando…</p>
+    } @else if (error()) {
+      <p role="alert">No se pudieron cargar los cultivos. Revisa si el servidor de la API está activo.</p>
+      <button type="button" (click)="cargar()">Reintentar</button>
+    } @else {
+      <div class="grid">
+        @for (cultivo of cultivos(); track cultivo.id) {
+          <article>
+            <p class="parcela">{{ cultivo.huerto_detalle.nombre }}</p>
+            <h3>{{ cultivo.nombre }}</h3>
+            <dl>
+              <div><dt>Estado</dt><dd>{{ cultivo.estado }}</dd></div>
+              <div><dt>Fecha de siembra</dt><dd><time [attr.datetime]="cultivo.fecha_siembra">{{ cultivo.fecha_siembra }}</time></dd></div>
+            </dl>
+          </article>
+        } @empty {
+          <p>La API todavía no tiene cultivos registrados.</p>
+        }
+      </div>
+    }
+  </section>
+  <footer>Angular y Django REST Framework · Datos de demostración</footer>
+</main>
+

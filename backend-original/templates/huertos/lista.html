@@ -1,0 +1,15 @@
+{% extends "huertos/base.html" %}
+{% block title %}{{ titulo }} | Gestión de Huertos{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>{{ titulo }}</h1>
+  <p><a class="btn" href="{% url crear_url %}">+ Crear registro</a></p>
+  {% if objetos %}
+  <table><thead><tr><th>ID</th><th>Información</th></tr></thead><tbody>
+  {% for objeto in objetos %}
+    <tr><td>{{ objeto.pk }}</td><td>{{ objeto }}</td></tr>
+  {% endfor %}
+  </tbody></table>
+  {% else %}<p class="muted">Todavía no hay registros. Puedes crear el primero.</p>{% endif %}
+</section>
+{% endblock %}
